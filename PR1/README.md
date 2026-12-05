@@ -30,20 +30,6 @@ Accurate property valuation is essential for real estate pricing, buyer advisory
 
 ---
 
-## Repository Structure
-
-```text
-Predictive-Insight-Engine/
-│
-├── Predictive_Insight_Engine.ipynb         # Main Jupyter Notebook (Parts A–I with code, plots & interpretations)
-├── RealEstate_HousePrice_Dataset_4200.csv  # Dataset containing 4,200 real estate property records
-├── Part_A_Theory_Concepts.pdf              # Conceptual theory document covering supervised learning & diagnostics
-├── screenshots/                            # Key output charts, regression lines, residual plots & comparison tables
-└── README.md                               # Comprehensive project documentation
-```
-
----
-
 ## Dataset Description
 
 The dataset (`RealEstate_HousePrice_Dataset_4200.csv`) consists of **4,200 property listings** and **12 columns**, split into **80% training data (3,360 samples)** and **20% testing data (840 samples)** using `random_state=42`.
